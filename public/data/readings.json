@@ -51,40 +51,44 @@
     ],
     "tafsir": [
       [
-        "1:1",
+        "1:1: Begin in Allah’s name",
         "Begin in Allah's name, acknowledging dependence on Him. The two names of mercy remind us that His mercy is vast."
       ],
       [
-        "1:2–3",
+        "1:2–3: Praise and mercy",
         "Praise belongs to Allah, who creates, sustains and nurtures all creation. His lordship is accompanied by mercy."
       ],
       [
-        "1:4",
+        "1:4: Accountability",
         "The Day of Judgment reminds us that our choices matter and that ultimate judgment belongs to Allah."
       ],
       [
-        "1:5",
+        "1:5: Worship and reliance",
         "Worship and seeking help are directed to Allah alone. This verse joins devotion with dependence."
       ],
       [
-        "1:6–7",
+        "1:6–7: The straight path",
         "We ask not merely to know the right path but to be guided along it, following those blessed by Allah and avoiding error."
       ]
     ],
     "vocabulary": [
       [
+        "رَبّ",
         "Rabb",
         "Lord and Sustainer"
       ],
       [
+        "رَحْمَة",
         "Rahmah",
         "Mercy"
       ],
       [
+        "صِرَاط",
         "Sirat",
         "Path"
       ],
       [
+        "دِين",
         "Din",
         "Judgment or recompense in this context"
       ]
@@ -97,7 +101,50 @@
     "personalReflection": "Am I seeking Allah's guidance in my daily decisions?",
     "dua": "Guide us to the straight path (1:6).",
     "next": "Al-Baqarah 2:1 onward",
-    "explanationNote": "Reconstructed educational explanation; not a verbatim archive or independently verified scholarly tafsir."
+    "explanationNote": "Reconstructed educational explanation; not a verbatim archive or independently verified scholarly tafsir. Visuals and cumulative summaries are newly added educational aids.",
+    "title": "Praise, worship and the straight path",
+    "intro": "Al-Fatihah opens our journey with praise of Allah, recognition of His mercy and accountability, and a prayer for guidance.",
+    "visuals": [
+      {
+        "kind": "cards",
+        "afterTafsir": 2,
+        "items": [
+          {
+            "title": "Mercy · 1:2–3",
+            "text": "Hope in Allah’s compassion."
+          },
+          {
+            "title": "Accountability · 1:4",
+            "text": "Remember the Day of Judgment."
+          }
+        ]
+      },
+      {
+        "kind": "comparison",
+        "afterTafsir": 3,
+        "items": [
+          {
+            "title": "You alone we worship",
+            "text": "Devotion to Allah."
+          },
+          {
+            "title": "You alone we ask for help",
+            "text": "Dependence on Allah."
+          }
+        ]
+      },
+      {
+        "kind": "illustration",
+        "afterTafsir": 4,
+        "src": "assets/straight-path.svg",
+        "alt": "A clear path leading toward a bright horizon",
+        "caption": "A visual metaphor for seeking guidance."
+      }
+    ],
+    "synthesis": "Our journey begins by recognizing Allah as our Lord, praising Him, acknowledging His mercy and remembering accountability. We turn to Him alone in worship and seek His help and guidance.",
+    "references": [
+      "https://quran.com/1"
+    ]
   },
   {
     "id": 2,
@@ -139,40 +186,44 @@
     ],
     "tafsir": [
       [
-        "2:1",
+        "2:1: The opening letters",
         "Alif Lam Mim are among the disconnected letters opening certain surahs. Their definitive meaning is known to Allah."
       ],
       [
-        "2:2",
+        "2:2: A book of guidance",
         "The Quran is guidance for those with taqwa: awareness of Allah that shapes their choices."
       ],
       [
-        "2:3",
+        "2:3: Faith expressed through action",
         "Faith in the unseen is expressed through prayer and generosity. Belief is not merely a claim but informs action."
       ],
       [
-        "2:4",
+        "2:4: Revelation and the Hereafter",
         "Believers accept revelation sent to Muhammad and earlier prophets, and have certainty about the Hereafter."
       ],
       [
-        "2:5",
+        "2:5: True success",
         "True success is described in terms of receiving and following guidance from Allah, not merely worldly achievement."
       ]
     ],
     "vocabulary": [
       [
+        "تَقْوَى",
         "Taqwa",
         "Mindfulness of Allah"
       ],
       [
+        "غَيْب",
         "Ghayb",
         "The unseen"
       ],
       [
+        "صَلَاة",
         "Salah",
         "Prayer"
       ],
       [
+        "مُفْلِحُون",
         "Muflihun",
         "The successful"
       ]
@@ -184,7 +235,40 @@
     ],
     "personalReflection": "How can I make my faith more visible through prayer and generosity?",
     "next": "Al-Baqarah 2:6 onward",
-    "explanationNote": "Reconstructed educational explanation; not a verbatim archive or independently verified scholarly tafsir."
+    "explanationNote": "Reconstructed educational explanation; not a verbatim archive or independently verified scholarly tafsir. Visuals and cumulative summaries are newly added educational aids.",
+    "title": "The qualities of sincere believers",
+    "intro": "The opening verses of Al-Baqarah introduce the Quran as guidance and describe the qualities of those who receive it.",
+    "visuals": [
+      {
+        "kind": "cards",
+        "afterTafsir": 2,
+        "items": [
+          {
+            "title": "Belief in the unseen",
+            "text": "Faith beyond what we can see."
+          },
+          {
+            "title": "Prayer",
+            "text": "Establish a relationship with Allah."
+          },
+          {
+            "title": "Generosity",
+            "text": "Share from what Allah has provided."
+          }
+        ]
+      },
+      {
+        "kind": "illustration",
+        "afterTafsir": 4,
+        "src": "assets/guidance-growth.svg",
+        "alt": "Three leaves growing from a single stem",
+        "caption": "A visual metaphor for faith expressed through action."
+      }
+    ],
+    "synthesis": "After asking for guidance in Al-Fatihah, we encounter the Quran as a book of guidance. Sincere believers respond through faith in the unseen, prayer, generosity, acceptance of revelation and certainty about the Hereafter.",
+    "references": [
+      "https://quran.com/2/1-5"
+    ]
   },
   {
     "id": 3,
@@ -232,36 +316,40 @@
     ],
     "tafsir": [
       [
-        "2:6–7",
+        "2:6–7: When guidance is rejected",
         "These verses describe entrenched rejection of faith and the sealing of hearts, hearing and sight. They warn of the spiritual consequences of rejecting guidance; they are not a license to judge particular people's hearts."
       ],
       [
-        "2:8–9",
+        "2:8–9: Outward claims and inward reality",
         "Some claim belief outwardly while lacking sincerity inwardly. Their attempt to deceive ultimately harms themselves."
       ],
       [
-        "2:10",
+        "2:10: The disease of the heart",
         "The disease of the heart refers here to spiritual and moral corruption, including hypocrisy and falsehood. The verse warns that such conditions can deepen."
       ],
       [
-        "2:11",
+        "2:11: Corruption disguised as reform",
         "People may present harmful conduct as reform. The warning invites us to examine actions and intentions rather than trusting claims alone."
       ]
     ],
     "vocabulary": [
       [
+        "قَلْب",
         "Qalb",
         "Heart"
       ],
       [
+        "مَرَض",
         "Marad",
         "Disease"
       ],
       [
+        "فَسَاد",
         "Fasad",
         "Corruption"
       ],
       [
+        "إِصْلَاح",
         "Islah",
         "Reform or making things right"
       ]
@@ -274,7 +362,50 @@
     "personalReflection": "Do my actions match what I claim to believe? Where can I improve my sincerity?",
     "dua": "Yā Muqallibal-qulūb, thabbit qalbī ʿalā dīnik. (O Turner of hearts, keep my heart firm upon Your religion.)",
     "next": "Al-Baqarah 2:12 onward",
-    "explanationNote": "Reconstructed educational explanation; not a verbatim archive or independently verified scholarly tafsir."
+    "explanationNote": "Reconstructed educational explanation; not a verbatim archive or independently verified scholarly tafsir. Visuals and cumulative summaries are newly added educational aids.",
+    "title": "Rejection, hypocrisy and sincerity",
+    "intro": "Following the description of sincere believers, these verses warn about entrenched rejection, outward claims of faith without sincerity, and corruption disguised as reform.",
+    "visuals": [
+      {
+        "kind": "illustration",
+        "afterTafsir": 0,
+        "src": "assets/covered-light.svg",
+        "alt": "Light obscured behind a dark screen",
+        "caption": "A metaphor for spiritual unresponsiveness, not physical disability."
+      },
+      {
+        "kind": "comparison",
+        "afterTafsir": 1,
+        "items": [
+          {
+            "title": "Outward claim",
+            "text": "Saying that one believes."
+          },
+          {
+            "title": "Inward reality",
+            "text": "The absence of sincere faith described in these verses."
+          }
+        ]
+      },
+      {
+        "kind": "cards",
+        "afterTafsir": 3,
+        "items": [
+          {
+            "title": "Claim",
+            "text": "We are only making things right."
+          },
+          {
+            "title": "Reflection",
+            "text": "Examine whether our actions actually bring benefit."
+          }
+        ]
+      }
+    ],
+    "synthesis": "The Quran describes sincere believers, entrenched rejection and hypocrisy. These passages remind us that guidance requires sincerity and action, not outward claims alone. We should examine our own intentions rather than judge the hidden beliefs of others.",
+    "references": [
+      "https://quran.com/2/6-11"
+    ]
   },
   {
     "id": 4,
