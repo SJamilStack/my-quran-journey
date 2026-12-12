@@ -411,6 +411,55 @@
       "https://quran.com/2/12-20",
       "https://quran.com/2:17/tafsirs/en-tafisr-ibn-kathir",
       "https://quran.com/3/8"
+    ],
+    "title": "The danger of hypocrisy and spiritual blindness",
+    "intro": "Yesterday, we learned about sincere believers, those who reject faith, and those who outwardly claim to believe but lack sincerity. Today's passage continues the discussion of hypocrisy and presents two powerful parables.",
+    "visuals": [
+      {
+        "kind": "comparison",
+        "afterTafsir": 2,
+        "items": [
+          {
+            "title": "Guidance",
+            "text": "What they gave away"
+          },
+          {
+            "title": "Misguidance",
+            "text": "What they chose instead"
+          }
+        ],
+        "caption": "Spiritual profit: None"
+      },
+      {
+        "kind": "illustration",
+        "afterTafsir": 3,
+        "src": "assets/extinguished-light.svg",
+        "alt": "A burning fire beside an extinguished fire"
+      },
+      {
+        "kind": "illustration",
+        "afterTafsir": 4,
+        "src": "assets/thunderstorm.svg",
+        "alt": "Two figures caught in a thunderstorm"
+      },
+      {
+        "kind": "cards",
+        "section": "synthesis",
+        "items": [
+          {
+            "title": "Sincere believers · 2:1–5",
+            "text": "They accept guidance, establish prayer, give from what Allah has provided and believe in the Hereafter."
+          },
+          {
+            "title": "Those who reject faith · 2:6–7",
+            "text": "These verses describe people entrenched in rejection and warn of spiritual blindness."
+          },
+          {
+            "title": "The hypocrites · 2:8–20",
+            "text": "They outwardly claim faith but conceal disbelief. Their dishonesty, arrogance and inconsistency lead to spiritual loss."
+          }
+        ]
+      }
     ]
   }
 ]
